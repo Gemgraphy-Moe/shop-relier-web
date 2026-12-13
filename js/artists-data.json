@@ -605,6 +605,9 @@
     "category": "",
     "photo": "13.jpg",
     "artistId": 13,
-    "tint": "#f2efe9"
+    "tint": "#f2efe9",
+    "seasons": [
+      "冬"
+    ]
   }
 ]
