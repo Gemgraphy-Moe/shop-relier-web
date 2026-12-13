@@ -579,5 +579,20 @@
     "photo": "17.jpg",
     "artistId": 17,
     "tint": "#f2efe9"
+  },
+  {
+    "name": "nana",
+    "kana": "なな",
+    "genre": "洋服",
+    "desc": "nanaさんの服は、我が子のために作ったことから始まりました👶\r\n国産綿100%のニット生地や、特別な編み方の生地を使い、肌触りと丈夫さにこだわった一着一着。\r\n伸縮性もよく、お子さんの体にやさしく寄り添ってくれます。\r\nネット洗濯OK、乾燥機はNGなど、お手入れ方法も一緒にお渡ししています。\r\n店頭でぜひ実際の肌触りを確かめにいらしてくださいね🧸",
+    "instagram": "https://www.instagram.com/nana.handmade.nana/",
+    "detailUrl": "artists/47.html",
+    "category": "",
+    "seasons": [
+      "冬"
+    ],
+    "photo": "47.jpg",
+    "artistId": 47,
+    "tint": "#f2efe9"
   }
 ]
