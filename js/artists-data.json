@@ -639,5 +639,20 @@
     "photo": "16.jpg",
     "artistId": 16,
     "tint": "#f2efe9"
+  },
+  {
+    "name": "MiiMau",
+    "kana": "ミーマウ",
+    "genre": "あみぐるみ",
+    "desc": "くるっと一周、どこから見ても可愛い MiiMauさんのあみぐるみたち。\r\n正面はもちろん、後ろ姿にまでこだわりが詰まっているんです。\r\n洗える素材や丈夫な縫い付けなど、長く愛せる工夫もたっぷり。\r\nその可愛さ、ぜひ店頭で実際に手に取って確かめてみてくださいね。",
+    "instagram": "https://www.instagram.com/miimau_amigurumi/",
+    "detailUrl": "artists/18.html",
+    "category": "",
+    "seasons": [
+      "冬"
+    ],
+    "photo": "18.jpg",
+    "artistId": 18,
+    "tint": "#f2efe9"
   }
 ]
