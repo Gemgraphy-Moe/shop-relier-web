@@ -609,5 +609,20 @@
     "seasons": [
       "冬"
     ]
+  },
+  {
+    "name": "cobito",
+    "kana": "コビト",
+    "genre": "陶土粘土小物",
+    "desc": "小さな手から生まれる、小さな世界。cobitoさんの作品が入荷しました。\r\n一つひとつに、そっと物語が宿っているような、そんな愛おしさがあります。\r\nぜひ店頭で、その小さな世界に触れてみてくださいね。",
+    "instagram": "https://www.instagram.com/cobito.cobito/",
+    "detailUrl": "artists/14.html",
+    "category": "",
+    "seasons": [
+      "冬"
+    ],
+    "photo": "14.jpg",
+    "artistId": 14,
+    "tint": "#f2efe9"
   }
 ]
