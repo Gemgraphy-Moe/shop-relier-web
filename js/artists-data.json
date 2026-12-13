@@ -594,5 +594,17 @@
     "photo": "47.jpg",
     "artistId": 47,
     "tint": "#f2efe9"
+  },
+  {
+    "name": "chandellessier",
+    "kana": "シャンデルシエ",
+    "genre": "アートプラスターとキャンドル",
+    "desc": "石膏の静けさと、キャンドルの灯り。chandellessierさんの作品は、昼と夜とで違う表情を見せてくれます。\r\n手に取るたびに、暮らしに小さな灯りを足したくなるような存在です。\r\n店頭で実際の空気感をぜひ手に取ってお楽しみください。",
+    "instagram": "",
+    "detailUrl": "artists/13.html",
+    "category": "",
+    "photo": "13.jpg",
+    "artistId": 13,
+    "tint": "#f2efe9"
   }
 ]
