@@ -686,5 +686,20 @@
     "photo": "49.jpg",
     "artistId": 49,
     "tint": "#f2efe9"
+  },
+  {
+    "name": "Coloré-Parfum",
+    "kana": "コロレパルファン",
+    "genre": "シーリングスタンプ",
+    "desc": "色と香りを纏うような、やさしい作品づくりをされているColoré-Parfumさん。\r\n派手さはないけれど、日々の暮らしにそっと寄り添ってくれるような佇まいが魅力です。\r\nまだまだ知られざる魅力がたくさんありそうな作家さんなので、これからの展開も楽しみにしていてください。\r\n店頭で実際の作品を見にいらしてくださいね。",
+    "instagram": "https://www.instagram.com/ayaka_sealingstamp/",
+    "detailUrl": "artists/50.html",
+    "category": "",
+    "seasons": [
+      "冬"
+    ],
+    "photo": "50.jpg",
+    "artistId": 50,
+    "tint": "#f2efe9"
   }
 ]
