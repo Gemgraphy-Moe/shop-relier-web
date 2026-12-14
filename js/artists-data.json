@@ -656,5 +656,20 @@
     "photo": "18.jpg",
     "artistId": 18,
     "tint": "#f2efe9"
+  },
+  {
+    "name": "kichi",
+    "kana": "キチ",
+    "genre": "かぎ編みアクセサリー",
+    "desc": "お気に入りのアクセサリーをつけた日は、なんだか気分が上がりませんか。\r\nkichiさんが一つひとつ丁寧にかぎ編みで仕立てるアクセサリーは、顔まわりを華やかに彩ってくれます。\r\nカラフルなものから、白や透明のシンプルなものまで幅広いラインナップ。\r\n金具はチタンやサージカルステンレスが中心なので、安心して身につけていただけます。\r\n一期一会の出逢いを、shop relierで探してみませんか。",
+    "instagram": "https://www.instagram.com/kana_2328/",
+    "detailUrl": "artists/48.html",
+    "category": "",
+    "seasons": [
+      "冬"
+    ],
+    "photo": "48.jpg",
+    "artistId": 48,
+    "tint": "#f2efe9"
   }
 ]
