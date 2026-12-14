@@ -704,5 +704,20 @@
     "photo": "50.jpg",
     "artistId": 50,
     "tint": "#f2efe9"
+  },
+  {
+    "name": "まほら屋",
+    "kana": "マホラヤ",
+    "genre": "はちみつ",
+    "desc": "『まほら屋』さんのはちみつは、愛情込めて育てた蜂たちが届けてくれる自然の恵み。非加熱でつくられているので、はちみつ本来の栄養をそのまま楽しめます。冬は結晶化してシャリシャリとした食感に変わりますが、それも非加熱の証。お湯に溶かしたり、寝る前にひと舐めしたりして、ほっとひと息ついてみませんか。店頭でも皆様のお越しをお待ちしております。",
+    "instagram": "https://www.instagram.com/mahoraya.hatimitsu/",
+    "detailUrl": "artists/46.html",
+    "category": "お菓子",
+    "seasons": [
+      "冬"
+    ],
+    "photo": "46.jpg",
+    "artistId": 46,
+    "tint": "#f2efe9"
   }
 ]
