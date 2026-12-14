@@ -344,7 +344,10 @@
     "category": "お菓子",
     "photo": "19.jpg",
     "artistId": 19,
-    "tint": "#f2efe9"
+    "tint": "#f2efe9",
+    "seasons": [
+      "冬"
+    ]
   },
   {
     "name": "un petit pas",
