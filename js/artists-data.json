@@ -671,5 +671,20 @@
     "photo": "48.jpg",
     "artistId": 48,
     "tint": "#f2efe9"
+  },
+  {
+    "name": "Risa Endo",
+    "kana": "リサ　エンドウ",
+    "genre": "アナログイラスト紙小物",
+    "desc": "静かに寄り添ってくれるような、Risa Endoさんの作品が入荷しました。\r\n手に取ると、ふっと肩の力が抜けるような心地よさがあります。\r\n丁寧な手仕事から生まれる一点ものを、ぜひ店頭で確かめてみてください。\r\n皆さまのご来店をお待ちしております。",
+    "instagram": "https://www.instagram.com/risaendo1109/",
+    "detailUrl": "artists/49.html",
+    "category": "",
+    "seasons": [
+      "冬"
+    ],
+    "photo": "49.jpg",
+    "artistId": 49,
+    "tint": "#f2efe9"
   }
 ]
